@@ -1,0 +1,23 @@
+body{
+  padding:10px;
+  margin:4px;
+  background-color: gainsboro;
+}
+h2{
+  padding: 4px;
+  border: 4px solid burlywood;
+  text-align: center;
+  font-size: bold;
+}
+button{
+  padding:4px;
+  border:2px solid groove;
+  color: lightpink;
+  margin-right: 20px;
+  background-color:lightslategray;
+  border-radius: 50px;
+}
+#mode{
+  margin:20px;
+  padding:10px;
+}
